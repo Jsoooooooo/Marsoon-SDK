@@ -7,7 +7,7 @@
 ## 安装
 
 ```bash
-npm install @cdjustin/chart-sdk@0.2.4
+npm install @cdjustin/chart-sdk@0.2.5
 ```
 
 ## 初始化与鉴权
@@ -220,7 +220,9 @@ chart.addEventListener('error', event => console.error(event.detail.message));
 chart.destroy();
 ```
 
-周线、月线和年线的 `timeframe_seconds` 分别为 `604800`、`2629800` 和 `31536000`。接入方按交易市场的日历生成各周期数据和实际开盘时间。同一根 K 线的足迹和 CVD 使用相同的 `unix`。
+80 分钟、120 分钟、2 日、3 日、周线、月线和年线的 `timeframe_seconds` 分别为 `4800`、`7200`、`172800`、`259200`、`604800`、`2629800` 和 `31536000`。这些周期由接入方按交易市场的日历提供。SDK 使用接入方给出的 K 线起点，同一根 K 线的足迹和 CVD 使用相同的 `unix`。
+
+足迹失衡设置中的「非 0」默认开启。关闭后，对角两侧中一侧有成交、另一侧为零时也可标记失衡。通过 `setFootprintSettings({ imbalance_nonzero_opposite: false })` 可从宿主设置。
 
 足迹支持 `profile`（足迹分布）、`cluster`（足迹簇）和 `aligned`（档位足迹）。在足迹分布和足迹簇中，用 `delta_volume` 同时显示买卖差和成交量。
 

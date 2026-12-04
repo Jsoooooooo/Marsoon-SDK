@@ -24,6 +24,7 @@ export interface FootprintSettings {
     show_value_area_highlight?: boolean;
     show_poc?: boolean;
     enable_imbalance?: boolean;
+    imbalance_nonzero_opposite?: boolean;
     imbalance_ratio?: number;
     stacked_imbalance_levels?: number;
     poc_thickness?: number;
