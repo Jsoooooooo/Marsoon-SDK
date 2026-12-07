@@ -7,7 +7,7 @@
 ## 安装
 
 ```bash
-npm install @cdjustin/chart-sdk@0.2.5
+npm install @cdjustin/chart-sdk@0.2.6
 ```
 
 ## 初始化与鉴权
@@ -225,6 +225,8 @@ chart.destroy();
 足迹失衡设置中的「非 0」默认开启。关闭后，对角两侧中一侧有成交、另一侧为零时也可标记失衡。通过 `setFootprintSettings({ imbalance_nonzero_opposite: false })` 可从宿主设置。
 
 足迹支持 `profile`（足迹分布）、`cluster`（足迹簇）和 `aligned`（档位足迹）。在足迹分布和足迹簇中，用 `delta_volume` 同时显示买卖差和成交量。
+
+浏览器会按图表标签页自动保存指标的参数、颜色、显隐和顺序。切换品种或周期会继续使用当前图表的指标配置，刷新页面或载入模板也会恢复已保存的配置。
 
 ## 读取指标数据
 

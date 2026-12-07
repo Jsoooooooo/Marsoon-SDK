@@ -1,30 +1,30 @@
 {
   "manifestVersion": 2,
   "apiVersion": "marsoon.chart.sdk.v1",
-  "sdkVersion": "0.2.5",
-  "releaseId": "0.2.5+12870d092d02157b.e2d68388fa875a7d.482d52546194a5d4",
+  "sdkVersion": "0.2.6",
+  "releaseId": "0.2.6+83ec0fd7953d2b22.afc91fa34bff663c.27639aadc4494c8c",
   "core": {
-    "js": "marsoon-chart-core-12870d092d02157b.js",
-    "sha256": "12870d092d02157bf4ce255fa703c2ebb544e893c0ad337b3d2754d1db0f7493",
-    "bytes": 104262
+    "js": "marsoon-chart-core-83ec0fd7953d2b22.js",
+    "sha256": "83ec0fd7953d2b22702fafeec26ea25f9de6188973aa59e4ee035db20794e5fd",
+    "bytes": 104265
   },
   "runtime": {
-    "js": "marsoon-chart-runtime-e2d68388fa875a7d.js",
-    "wasm": "marsoon-chart-runtime-482d52546194a5d4_bg.wasm",
+    "js": "marsoon-chart-runtime-afc91fa34bff663c.js",
+    "wasm": "marsoon-chart-runtime-27639aadc4494c8c_bg.wasm",
     "sha256": {
-      "js": "e2d68388fa875a7deef2bb903a11704cd26ca6547dd64a92e741777c6770a84d",
-      "wasm": "482d52546194a5d4c3dd5c515dcdb84aac3913a260c3a726c3fc815986938fec"
+      "js": "afc91fa34bff663c9cc103f5f4068867577525c1129eb4814b840bd005c5395c",
+      "wasm": "27639aadc4494c8c3e020844cb499c04ecc2fd31468e92c11aa839f6f7ee4b76"
     },
     "bytes": {
-      "js": 33872,
-      "wasm": 10786795
+      "js": 33866,
+      "wasm": 10827585
     }
   },
   "protection": {
     "version": 1,
-    "buildId": "affd012adab77ec83ed1b5c1",
-    "customerTag": "cust-7f9abd898c7b2332b3aef802ec140ac8",
-    "binding": "3b77e8fb4e91fa087f73be2f69ec8f5079db12e86c7e2786876d07518ffb0e5e",
+    "buildId": "71de13111349550fb3d61620",
+    "customerTag": "cust-7be252b3b08c41caf55c752287f4d8cb",
+    "binding": "4579483a2720c27a476ed9e0d222a49834d178483089d623de8c4cfbd822ab87",
     "runtime": "private-module-v1",
     "javascript": "bundled-signed-v1",
     "vm": "randomized-cold-policy-v3",
@@ -32,50 +32,50 @@
     "abi": {
       "version": 3,
       "exports": {
-        "bootstrap": "r77d30227c2159e6d",
-        "control": "r3ae77571b22a34ba",
-        "json": "r91555f1c87116d10",
-        "binary": "r2920b15250f51262",
-        "events": "r312d3725e5d016f6"
+        "bootstrap": "rf1576f353c1ce29a",
+        "control": "rae48d607debd725d",
+        "json": "r22530717434efb85",
+        "binary": "r68af727a7d14150c",
+        "events": "re500e13af63b7905"
       },
       "ingress": {
-        "replaceCandles": 32561410,
-        "appendCandles": 1210645490,
-        "replaceFootprints": 432769576,
-        "appendFootprints": 545316371,
-        "replaceCvds": 2077554680,
-        "appendCvds": 527867083,
-        "replaceTrades": 1513843992,
-        "appendTrades": 1027382580,
-        "replaceSeries": 261931701,
-        "appendSeries": 1421879895,
-        "control": 143208140,
-        "replaceTradesBinary": 1083202700,
-        "appendTradesBinary": 1591691879
+        "replaceCandles": 1927004939,
+        "appendCandles": 1057753048,
+        "replaceFootprints": 1658429450,
+        "appendFootprints": 1630344311,
+        "replaceCvds": 317040393,
+        "appendCvds": 449847062,
+        "replaceTrades": 1376176287,
+        "appendTrades": 1407404459,
+        "replaceSeries": 642539203,
+        "appendSeries": 1482633333,
+        "control": 1075718247,
+        "replaceTradesBinary": 1779396255,
+        "appendTradesBinary": 1882540872
       },
       "control": {
-        "authorizationBegin": 1058426341,
-        "authorizationStatus": 200446889,
-        "authorizationAccept": 1443161362,
-        "authorizationBlock": 1110762715,
-        "update": 1360404861,
-        "ingressStatus": 1063494892
+        "authorizationBegin": 1440779215,
+        "authorizationStatus": 1458942377,
+        "authorizationAccept": 1268723983,
+        "authorizationBlock": 2115294339,
+        "update": 824020172,
+        "ingressStatus": 715890126
       }
     },
-    "abiBinding": "c2ee85038d640da04465a4045f95e34d9caf6568a658810af2b234b45e969900",
+    "abiBinding": "70bd5c24801bb6a5631fef1bf6323b68cb8c596174a34c90d230c04428a65aaa",
     "strings": "per-entry-lazy-v2"
   },
-  "releaseSequence": 1796381416818,
-  "issuedAt": "2026-12-04T10:50:16.818Z",
-  "expiresAt": "2027-01-03T10:50:16.818Z",
+  "releaseSequence": 1796652092861,
+  "issuedAt": "2026-12-07T14:01:32.861Z",
+  "expiresAt": "2027-01-06T14:01:32.861Z",
   "heatmap": {
     "manifest": "heatmap-runtime/bundle-manifest.json",
-    "sha256": "4c5ec2092afbeb3f0f01124174042712b6373ed2a170b585cedd074ab984d224"
+    "sha256": "91eeece233db7c48450342b2c15c0ec1cf8c818f7e2f36171ec7951baa816122"
   },
   "signature": {
     "version": 1,
     "algorithm": "Ed25519",
     "keyId": "ed25519-f1f20b47c42e823f",
-    "value": "zV9nHWt/0nRcr4r7TVCXQsaYkriVGzmpLKFwBDtl/HcjbCH6prtSUdrgGtJbSXm1gxA37O6IPfGv6rQJ4omIAw=="
+    "value": "MQ5ie094sJjvwUqx+TMAX6VgnZ59q22zyHfPkMHnXyGL69A9uf7xyWXL8t6Qa7p8vfmsdYd4D9+aXUF+iT37CA=="
   }
 }
