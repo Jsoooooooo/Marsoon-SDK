@@ -1,6 +1,6 @@
 {
   "name": "@cdjustin/chart-sdk",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "description": "Marsoon chart SDK with built-in AppKey authorization",
   "license": "UNLICENSED",
   "keywords": [
